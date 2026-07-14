@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Everything Burns — Tailings Generator 🔥</title>
+<style>
+  body { background:#000; color:#ffd700; font-family:Arial; padding:40px; }
+  h1 { text-shadow:0 0 20px #ff4500; }
+  button {
+    background:#ff4500;
+    border:none;
+    padding:12px 20px;
+    margin:10px;
+    font-size:1rem;
+    color:#fff;
+    cursor:pointer;
+    border-radius:6px;
+    box-shadow:0 0 10px #ff4500;
+  }
+  #output { margin-top:20px; white-space:pre-wrap; font-size:1.1rem; }
+</style>
+</head>
+<body>
+
+<h1>Everything Burns — Tailings Generator 🔥</h1>
+<p>Click a button to generate niche‑relevant prompts for your subscribers.</p>
+
+<button onclick="generateBrandTailings()">Brand Tailings</button>
+<button onclick="generateNicheTailings()">Niche Tailings</button>
+
+<div id="output"></div>
+
+<script>
+function generateBrandTailings() {
+  const lines = [
+    "🔥 Define your brand in one sentence.",
+    "🔥 Write your origin story in 3 lines.",
+    "🔥 List 5 emotions your brand should make people feel.",
+    "🔥 Create a tagline that burns into memory.",
+    "🔥 Describe your brand’s voice: soft, sharp, bold, mystical?",
+    "🔥 Write a 10‑word elevator pitch.",
+    "🔥 Identify your signature visual: color, symbol, shape.",
+    "🔥 What transformation does your brand promise?",
+    "🔥 What problem does your brand solve instantly?",
+    "🔥 What makes your brand unforgettable?"
+  ];
+  document.getElementById('output').innerText = lines.join("\n");
+}
+
+function generateNicheTailings() {
+  const lines = [
+    "🔥 Identify your niche in one sentence.",
+    "🔥 Write 3 micro‑topics your audience cares about.",
+    "🔥 Create 5 content ideas for your niche.",
+    "🔥 Write a short tutorial your niche needs today.",
+    "🔥 Describe your ideal subscriber.",
+    "🔥 What pain point does your niche struggle with?",
+    "🔥 What quick win can you give them?",
+    "🔥 Write a 15‑second reel idea for your niche.",
+    "🔥 Create a downloadable checklist for your niche.",
+    "🔥 Write a motivational line your niche needs to hear."
+  ];
+  document.getElementById('output').innerText = lines.join("\n");
+}
+</script>
+
+</body>
+</html>
