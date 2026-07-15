@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Everything Burns — SEO Keyword Tool 🔥</title>
+<style>
+  body { background:#000; color:#ffd700; font-family:Arial; padding:40px; }
+  input, button { padding:10px; font-size:1rem; }
+  #results { margin-top:20px; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<h1>SEO Keyword Generator 🔥</h1>
+<p>Enter a topic and generate keyword clusters.</p>
+
+<input id="topic" placeholder="Enter your topic...">
+<button onclick="generateKeywords()">Generate</button>
+
+<div id="results"></div>
+
+<script>
+function generateKeywords() {
+  const topic = document.getElementById('topic').value;
+  if (!topic) return;
+
+  const base = topic.toLowerCase();
+  const keywords = [
+    `${base} guide`,
+    `${base} tutorial`,
+    `${base} tips`,
+    `${base} best practices`,
+    `${base} for beginners`,
+    `${base} advanced strategies`,
+    `${base} tools`,
+    `${base} checklist`,
+    `${base} examples`,
+    `${base} how to improve ${base}`,
+    `${base} optimization`,
+    `${base} secrets`,
+    `${base} hacks`,
+    `${base} mistakes to avoid`,
+    `${base} step-by-step`
+  ];
+
+  document.getElementById('results').innerText =
+    `🔥 Keyword Cluster for: ${topic}\n\n` + keywords.join("\n");
+}
+</script>
+
+</body>
+</html>
